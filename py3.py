@@ -30,15 +30,15 @@ Cara Descrypt
 
 CONTOH FILE YANG SUDAH DI ENSKRIPSI
 
-#Enskripsi By Rahmat
-#Di Buat Pada Fri Mar 12 15:36:24 2021
+#Enskripsi By JavaScript
+#jangan kepo kepo dalam script dor aku ini
 import base64 , bz2
 exec(base64.b64decode(bz2.decompress(b'BZh91AY&SY\x93\x91\x14\xf8\x00\x00\x07\x8f\x80\x00\x02\x08x \x90\x18\x81H` \x00"\x80\xd3\xd4f\xa6\xd4(i\xa6\x00\x1e\xcc`-\x81\xe2\xfc\x98\x06Z\x12\xcf\xc5\xdc\x91N\x14$$\xe4E>\x00')))
 
 UBAH KODE DI ATAS MENJADI
 
-#Enskripsi By Rahmat
-#Di Buat Pada Fri Mar 12 15:36:24 2021
+#Enskripsi By JavaScript
+#jangan kepo kepo dalam script dor aku ini
 import base64 , bz2
 x = base64.b64decode(bz2.decompress(b'BZh91AY&SY\x93\x91\x14\xf8\x00\x00\x07\x8f\x80\x00\x02\x08x \x90\x18\x81H` \x00"\x80\xd3\xd4f\xa6\xd4(i\xa6\x00\x1e\xcc`-\x81\xe2\xfc\x98\x06Z\x12\xcf\xc5\xdc\x91N\x14$$\xe4E>\x00'))
 y = x.decode('utf-8')
@@ -56,16 +56,16 @@ $ pip3 install uncompyle6
 CONTOH FILE YANG SUDAH DI COMPILE MENGGUNAKAN MARSHAL
 
 #coding=utf-8
-#enskripsi By Rahmat
-#Di Buat Pada Fri Mar 12 15:43:11 2021
+#Enskripsi By JavaScript
+#jangan kepo kepo dalam script dor aku ini
 import marshal
 exec(marshal.loads(b'\xe3\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x00\x00@\x00\x00\x00s\x0c\x00\x00\x00e\x00d\x00\x83\x01\x01\x00d\x01S\x00)\x02Z\x05HelloN)\x01\xda\x05print\xa9\x00r\x02\x00\x00\x00r\x02\x00\x00\x00\xfa\x0b<Ayu Putri>\xda\x08<module>\x01\x00\x00\x00\xf3\x00\x00\x00\x00'))
 
 UBAH KODE TADI MENJADI
 
 #coding=utf-8
-#enskripsi By Rahmat
-#Di Buat Pada Fri Mar 12 15:43:11 2021
+#Enskripsi By JavaScript
+#jangan kepo kepo dalam script dor aku ini
 import marshal
 from uncompyle6.main import decompile
 x = marshal.loads(b'\xe3\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x00\x00@\x00\x00\x00s\x0c\x00\x00\x00e\x00d\x00\x83\x01\x01\x00d\x01S\x00)\x02Z\x05HelloN)\x01\xda\x05print\xa9\x00r\x02\x00\x00\x00r\x02\x00\x00\x00\xfa\x0b<Ayu Putri>\xda\x08<module>\x01\x00\x00\x00\xf3\x00\x00\x00\x00')
@@ -153,7 +153,7 @@ def file_size(file_path):
         file_info = stat(file_path)
         return convert_bytes(file_info.st_size)
         
-info_sc = lambda : print (f"{logo}\n\033[92mINFO SCRIPT\n========================\n\033[94m[\033[93m✓\033[94m] \033[96mAuthor: \033[92mRahmat adha\n\033[94m[\033[93m✓\033[94m] \033[96mTeam  : {warna()}TNT {warna()}ANONYMOUS \033[91mINDO\033[97mNESIA\n\033[94m[\033[93m✓\033[94m] \033[96mScript: {warna()}{basename(argv[0])}\n\033[94m[\033[93m✓\033[94m] \033[96mPath  : {realpath(argv[0])}\n\033[94m[\033[93m✓\033[94m] \033[96mSize  : {file_size(realpath(argv[0]))}\n\033[94m[\033[93m✓\033[94m] \033[96mLink  : {warna()}https://github.com/MR-X-Junior/enc\n\033[94m[\033[93m✓\033[94m] \033[96mUpdate: {warna()}{UPDATE}\n\033[94m[\033[93m✓\033[94m] \033[96mVersi : 0.1\n\n\033[92mContact Me ^_^\n==================\n\033[94m[\033[93m✓\033[94m] \033[96mGithub: {warna()}https://github.com/MR-X-Junior/\n\033[94m[\033[93m✓\033[94m] \033[96mFb.   : {warna()}https://www.facebook.com/Anjay.pro098\n\033[94m[\033[93m✓\033[94m] \033[96mWa.   : {warna()}+62 85754629509\n\033[94m[\033[93m✓\033[94m] \033[96mEmail : {warna()}termux.indonesia01@gmail.com\n")
+info_sc = lambda : print (f"{logo}\n\033[92mINFO SCRIPT\n========================\n\033[94m[\033[93m✓\033[94m] \033[96mAuthor: \033[92mJavaScript Xl Dor\n\033[94m[\033[93m✓\033[94m] \033[96mTeam  : {warna()}TNT {warna()}ANONYMOUS \033[91mINDO\033[97mNESIA\n\033[94m[\033[93m✓\033[94m] \033[96mScript: {warna()}{basename(argv[0])}\n\033[94m[\033[93m✓\033[94m] \033[96mPath  : {realpath(argv[0])}\n\033[94m[\033[93m✓\033[94m] \033[96mSize  : {file_size(realpath(argv[0]))}\n\033[94m[\033[93m✓\033[94m] \033[96mLink  : {warna()}https://github.com/HzStoreXL/enc\n\033[94m[\033[93m✓\033[94m] \033[96mUpdate: {warna()}{UPDATE}\n\033[94m[\033[93m✓\033[94m] \033[96mVersi : 0.1\n\n\033[92mContact Me ^_^\n==================\n\033[94m[\033[93m✓\033[94m] \033[96mGithub: {warna()}https://github.com/HzStoreXL/\n\033[94m[\033[93m✓\033[94m] \033[96mFb.   : {warna()}https://www.facebook.com/Anjay.pro098\n\033[94m[\033[93m✓\033[94m] \033[96mWa.   : {warna()}+62882016736245\n\033[94m[\033[93m✓\033[94m] \033[96mEmail : {warna()}termux.indonesia01@gmail.com\n")
 
 def info_sys():
 	try:
@@ -271,28 +271,28 @@ def folder():
 def b85(code):
     a = b85encode(bytes(code,'utf-8'))
     b = a.decode('utf-8')
-    c = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b85decode('{b}'))"
+    c = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b85decode('{b}'))"
     return c
 
 #Enskripsi Base64
 def b64(code):
 	a = b64encode(bytes(code,'utf-8'))
 	b = a.decode('utf-8')
-	c = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b64decode('{b}'))"
+	c = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b64decode('{b}'))"
 	return c
 
 #Enskripsi Base32
 def b32(code):
 	a = b32encode(bytes(code,'utf-8'))
 	b = a.decode('utf-8')
-	c = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b32decode('{b}'))"
+	c = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b32decode('{b}'))"
 	return c
 
 #Enskripsi Base16
 def b16(code):
 	a = b16encode(bytes(code,'utf-8'))
 	b = a.decode('utf-8')
-	c = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b16decode('{b}'))"
+	c = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport base64\nexec(base64.b16decode('{b}'))"
 	return c
 
 #Enskripsi Marshal
@@ -300,32 +300,32 @@ def marshal(code):
 	a = compile(code,'<Ayu Putri>','exec')
 	b = dumps(a)
 	c = repr(b)
-	d = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport marshal\nexec(marshal.loads({c}))"
+	d = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport marshal\nexec(marshal.loads({c}))"
 	return d
 
 #Enskripsi zlib
 def zlib(code):
 	a = compress(bytes(code,'utf-8'))
-	b = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport zlib\nexec(zlib.decompress({a}))"
+	b = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport zlib\nexec(zlib.decompress({a}))"
 	return b
 
 #Enskripsi bz2
 def bz(code):
 	a = bz2(bytes(code,'utf-8'))
-	b = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport bz2\nexec(bz2.decompress({a}))"
+	b = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport bz2\nexec(bz2.decompress({a}))"
 	return b
 
 #Enskripsi Hex
 def Hex(code):
 	a = hexlify(bytes(code,'utf-8'))
 	b = a.decode('utf-8')
-	c = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport binascii\nexec(binascii.unhexlify('{b}'))"
+	c = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport binascii\nexec(binascii.unhexlify('{b}'))"
 	return c
 
 #Enskripsi lzma
 def lz(code):
 	a = lzma(bytes(code,'utf-8'))
-	b = f"#coding=utf-8\n#enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport lzma\nexec(lzma.decompress({a}))"
+	b = f"#coding=utf-8\n#enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport lzma\nexec(lzma.decompress({a}))"
 	return b
 
 #Enskripsi String
@@ -342,7 +342,7 @@ def string(code,huruf):
 		for x in a:
 			b.append(huruf.replace("'","").replace('"','')*x)
 		else:
-			data = '#coding=utf-8\n#Enskripsi By Rahmat\n#Di Buat Pada : {}\n#String : {}\ndata={};exec("".join([chr(len(i)) for i in data]))'.format(ctime(),huruf,b)
+			data = '#coding=utf-8\n#Enskripsi By JavaScript\n#Di Buat Pada : {}\n#String : {}\ndata={};exec("".join([chr(len(i)) for i in data]))'.format(ctime(),huruf,b)
 			simpan(data)
 			
 
@@ -375,7 +375,7 @@ def saveDir(body , folder = 'HasilEnskripsi'):
 def dua_lapis(a,b,c,d,e1,e2):
 	A = a(bytes(c,'utf-8'))
 	B = b(A)
-	C = f'#Enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport {d}\nexec({e1}({e2}({B})))'
+	C = f'#Enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport {d}\nexec({e1}({e2}({B})))'
 	return C
 	#simpan(dua_lapis(a = b64encode , b = b32encode , c = file() , d = 'base64' , e1 = "base64.b64decode" , e2 = "base64.b32decode"))
 	
@@ -384,7 +384,7 @@ def tiga_lapis(a,b,c,d,e,e1,e2,e3):
 	A = a(bytes(abc,'utf-8'))
 	B = b(A)
 	C = c(B)
-	D = f'#Enskripsi By Rahmat\n#Di Buat Pada {ctime()}\nimport {e}\nexec({e1}({e2}({e3}({C}))))'
+	D = f'#Enskripsi By JavaScript\n#Di Buat Pada {ctime()}\nimport {e}\nexec({e1}({e2}({e3}({C}))))'
 	return D
 	#tiga_lapis(a = b85encode , b = b64encode , c = b32encode , d = file() , e = 'base64' , e1 = 'base64.b85decode' , e2 = 'base64.b64decode' , e3 = 'base64.b32decode')
 	
