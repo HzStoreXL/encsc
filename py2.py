@@ -80,7 +80,7 @@ def shal(code):
 	a = compile(code,'<Ayu Putri>','exec')
 	b = dumps(a)
 	c = repr(b)
-	d = "#coding=utf-8\n#Enskripsi By Rahmat\nimport marshal\nexec(marshal.loads({}))".format(c)
+	d = "#coding=utf-8\n#Enskripsi By JavaScript\nimport marshal\nexec(marshal.loads({}))".format(c)
 	return d
 			
 def main(code , cout):
@@ -91,12 +91,12 @@ def main(code , cout):
 	ac = []
 	try:
 		print "\033[94m[\033[93m!\033[94m] \033[93mLoading"
-		kay = "#coding=utf-8\n#Enskripsi By Rahmat ^_^\n#Python Version : {}\nimport binascii\nexec(binascii.unhexlify('{}'))".format(version[0:6] , Hex(code))
-		a = "#coding=utf-8\n#Enskripsi By Rahmat ^_^\n#Python Version : {}\nimport base64\nexec(base64.b64decode('{}'))".format(version[0:6] , b64encode(kay))
-		b = "#coding=utf-8\n#Enskripsi By Rahmat ^_^\n#Python Version : {}\nimport base64\nexec(base64.b32decode('{}'))".format(version[0:6] , b32encode(a))
-		c = "#coding=utf-8\n#Enskripsi By Rahmat ^_^\n#Python Version : {}\nimport base64\nexec(base64.b16decode('{}'))".format(version[0:6] , b16encode(b))
-		d = "#coding=utf-8\n#Enskripsi By Rahmat ^_^\n#Python Version : {}\nimport bz2\nexec(bz2.decompress({}))".format(version[0:6] , repr(bz2(c)))
-		e = "#coding=utf-8\n#Enskripsi By Rahmat ^_^\n#Python Version : {}\nimport zlib\nexec(zlib.decompress({}))".format(version[0:6] , repr(zlib(d)))
+		kay = "#coding=utf-8\n#Enskripsi By JavaScript ^_^\n#Python Version : {}\nimport binascii\nexec(binascii.unhexlify('{}'))".format(version[0:6] , Hex(code))
+		a = "#coding=utf-8\n#Enskripsi By JavaScript ^_^\n#Python Version : {}\nimport base64\nexec(base64.b64decode('{}'))".format(version[0:6] , b64encode(kay))
+		b = "#coding=utf-8\n#Enskripsi By JavaScript ^_^\n#Python Version : {}\nimport base64\nexec(base64.b32decode('{}'))".format(version[0:6] , b32encode(a))
+		c = "#coding=utf-8\n#Enskripsi By JavaScript ^_^\n#Python Version : {}\nimport base64\nexec(base64.b16decode('{}'))".format(version[0:6] , b16encode(b))
+		d = "#coding=utf-8\n#Enskripsi By JavaScript ^_^\n#Python Version : {}\nimport bz2\nexec(bz2.decompress({}))".format(version[0:6] , repr(bz2(c)))
+		e = "#coding=utf-8\n#Enskripsi By JavaScript ^_^\n#Python Version : {}\nimport zlib\nexec(zlib.decompress({}))".format(version[0:6] , repr(zlib(d)))
 		for x in e:
 			aa.append(ord(x))
 		for x in aa:
@@ -119,7 +119,7 @@ def main(code , cout):
 			b = buka(save,O_CREAT | O_WRONLY)
 			write(b,a)
 			write(b,'\n\nCATATAN : SCRIPT INI HANYA BISA DI RUN MENGGUNAKAN PYTHON VERSI : {}'.format(version[0:6]))
-			write(b,'\n# Script Di Enskripsi Menggunakan : https://github.com/MR-X-Junior/enc\n\nContact Me ^_^\n=====================\nAuthor : Rahmat adha\nWhatsApp : +62 85754629509\nFacebook : https://www.facebook.com/Anjay.pro098\nEmail : termux.indonesia01@gmail.com\nGithub : https://github.com/MR-X-Junior/\n\nINFO SYSTEM\n====================\n')
+			write(b,'\n# Script Di Enskripsi Menggunakan : https://github.com/HzStoreXL/enc\n\nContact Me ^_^\n=====================\nAuthor : JavaScript\nWhatsApp : +62882016736245\nFacebook : https://www.facebook.com/Anjay.pro098\nEmail : termux.indonesia01@gmail.com\nGithub : https://github.com/HzStoreXL/\n\nINFO SYSTEM\n====================\n')
 			for x in environ:
 				write(b,'%s : %s\n' % (x , environ[x]))
 			close(b)
